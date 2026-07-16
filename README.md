@@ -10,9 +10,9 @@ A switch sets dot/dash, buttons enter/decode/clear the sequence, and the decoded
 Files
 
 
-morse_decoder.v — main design
-tb_morse_decoder.v — testbench
-morse_decoder.xdc — pin constraints
+morse_decoder.v — main design,
+tb_morse_decoder.v — testbench,
+morse_decoder.xdc — pin constraints.
 
 
 Tools
